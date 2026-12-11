@@ -1,0 +1,56 @@
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+    "tools": [
+      {
+        "name": "gmail_users_settings_send_as_smime_info_insert",
+        "description": "Google Workspace API method gmail_users_settings_send_as_smime_info_insert.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {}
+        }
+      },
+      {
+        "name": "calendar_calendar_list_watch",
+        "description": "Google Workspace API method calendar_calendar_list_watch.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {}
+        }
+      },
+      {
+        "name": "drive_permissions_list",
+        "description": "Google Workspace API method drive_permissions_list.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {}
+        }
+      },
+      {
+        "name": "gmail_users_messages_list",
+        "description": "Google Workspace API method gmail_users_messages_list.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {}
+        }
+      },
+      {
+        "name": "docs_documents_batch_update",
+        "description": "Google Workspace API method docs_documents_batch_update.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {}
+        }
+      },
+      {
+        "name": "sheets_spreadsheets_values_batch_clear_by_data_filter",
+        "description": "Google Workspace API method sheets_spreadsheets_values_batch_clear_by_data_filter.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {}
+        }
+      }
+    ]
+  }
+}

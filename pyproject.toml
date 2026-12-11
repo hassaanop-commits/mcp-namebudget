@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-namebudget"
+version = "0.1.0"
+description = "Check MCP tool names the way each client presents them to the model: prefix length budgets, provider character rules and cross-server collisions."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Muhammad Hassaan" }]
+keywords = ["mcp", "model-context-protocol", "llm", "agents", "tool-calling", "linter"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+mcp-namebudget = "mcp_namebudget.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/hassaanop-commits/mcp-namebudget"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

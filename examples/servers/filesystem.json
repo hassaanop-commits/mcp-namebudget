@@ -1,0 +1,112 @@
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+    "tools": [
+      {
+        "name": "read_text_file",
+        "description": "Filesystem operation: read text file.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {}
+        }
+      },
+      {
+        "name": "read_media_file",
+        "description": "Filesystem operation: read media file.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {}
+        }
+      },
+      {
+        "name": "read_multiple_files",
+        "description": "Filesystem operation: read multiple files.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {}
+        }
+      },
+      {
+        "name": "write_file",
+        "description": "Filesystem operation: write file.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {}
+        }
+      },
+      {
+        "name": "edit_file",
+        "description": "Filesystem operation: edit file.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {}
+        }
+      },
+      {
+        "name": "create_directory",
+        "description": "Filesystem operation: create directory.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {}
+        }
+      },
+      {
+        "name": "list_directory",
+        "description": "Filesystem operation: list directory.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {}
+        }
+      },
+      {
+        "name": "list_directory_with_sizes",
+        "description": "Filesystem operation: list directory with sizes.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {}
+        }
+      },
+      {
+        "name": "directory_tree",
+        "description": "Filesystem operation: directory tree.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {}
+        }
+      },
+      {
+        "name": "move_file",
+        "description": "Filesystem operation: move file.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {}
+        }
+      },
+      {
+        "name": "search_files",
+        "description": "Filesystem operation: search files.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {}
+        }
+      },
+      {
+        "name": "get_file_info",
+        "description": "Filesystem operation: get file info.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {}
+        }
+      },
+      {
+        "name": "list_allowed_directories",
+        "description": "Filesystem operation: list allowed directories.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {}
+        }
+      }
+    ]
+  }
+}

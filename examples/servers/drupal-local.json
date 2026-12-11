@@ -1,0 +1,32 @@
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+    "tools": [
+      {
+        "name": "tools_ai_agent_agent___add_default_information_tool",
+        "description": "Drupal Tool API plugin tools_ai_agent_agent___add_default_information_tool.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {}
+        }
+      },
+      {
+        "name": "tools_ai_agent_agent___list_agents",
+        "description": "Drupal Tool API plugin tools_ai_agent_agent___list_agents.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {}
+        }
+      },
+      {
+        "name": "tools_node___load_content_entity",
+        "description": "Drupal Tool API plugin tools_node___load_content_entity.",
+        "inputSchema": {
+          "type": "object",
+          "properties": {}
+        }
+      }
+    ]
+  }
+}
